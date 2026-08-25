@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>doodledo · 취소·환불 약관</title>
+<meta name="description" content="두들두(doodledo) 취소·환불 약관 — 주문취소, 반품 및 환불에 관한 사항" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+<style>
+  :root {
+    --bg:        #2b2e38;
+    --bg-card:   #31343f;
+    --bg-soft:   #262932;
+    --border:    #3c4150;
+    --lavender:  #b8b0e6;
+    --lavender-2:#9a8fd6;
+    --text:      #d7dae3;
+    --text-dim:  #9aa0b0;
+    --white:     #f4f5f8;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+    line-height: 1.75;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+
+  /* ── brand header ── */
+  .brand {
+    text-align: center;
+    margin-bottom: 44px;
+  }
+  .brand .logo {
+    font-family: "Playfair Display", Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 40px;
+    letter-spacing: 1px;
+    color: var(--lavender);
+    text-decoration: none;
+    display: inline-block;
+  }
+  .brand .rule {
+    width: 46px;
+    height: 2px;
+    background: var(--lavender-2);
+    margin: 18px auto 0;
+    border-radius: 2px;
+    opacity: .8;
+  }
+
+  /* ── doc head ── */
+  .doc-head { text-align: center; margin-bottom: 40px; }
+  .doc-head h1 {
+    color: var(--white);
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    margin: 0 0 12px;
+  }
+  .doc-head .eff {
+    color: var(--lavender-2);
+    font-size: 13.5px;
+    letter-spacing: .3px;
+  }
+
+  .intro {
+    background: var(--bg-soft);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 22px;
+    font-size: 14.5px;
+    color: var(--text-dim);
+    margin-bottom: 40px;
+  }
+
+  /* ── articles ── */
+  article { margin-bottom: 34px; }
+  article h2 {
+    color: var(--lavender);
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 0 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border);
+  }
+  .lead { color: var(--text-dim); font-size: 14.5px; margin: 0 0 12px; }
+
+  ul { list-style: none; margin: 0; padding: 0; }
+  ul li {
+    position: relative;
+    padding-left: 18px;
+    margin-bottom: 11px;
+    font-size: 15px;
+    color: var(--text);
+  }
+  ul li::before {
+    content: "";
+    position: absolute;
+    left: 2px; top: 11px;
+    width: 5px; height: 5px;
+    border-radius: 50%;
+    background: var(--lavender-2);
+  }
+  ul li b { color: var(--white); font-weight: 600; }
+  .muted { color: var(--text-dim); }
+
+  /* ── footer ── */
+  footer {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    text-align: center;
+  }
+  footer .co {
+    color: var(--text-dim);
+    font-size: 12.5px;
+    line-height: 2;
+    word-break: keep-all;
+  }
+  footer .co a { color: var(--lavender-2); text-decoration: none; }
+  footer .top {
+    display: inline-block;
+    margin-top: 18px;
+    font-size: 12px;
+    color: var(--lavender);
+    text-decoration: none;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 7px 18px;
+    transition: background .15s ease;
+  }
+  footer .top:hover { background: var(--bg-card); }
+
+  /* ── responsive ── */
+  @media (max-width: 600px) {
+    .wrap { padding: 40px 18px 72px; }
+    .brand .logo { font-size: 34px; }
+    .doc-head h1 { font-size: 23px; }
+    body { font-size: 15px; }
+    article h2 { font-size: 16.5px; }
+    ul li { font-size: 14.5px; }
+  }
+</style>
+</head>
+<body>
+  <main class="wrap" id="top">
+    <header class="brand">
+      <a class="logo" href="#top">doodledo</a>
+      <div class="rule"></div>
+    </header>
+
+    <div class="doc-head">
+      <h1>취소·환불 약관</h1>
+      <div class="eff">시행일&nbsp;&nbsp;2026년 6월 11일</div>
+    </div>
+
+    <p class="intro">
+      본 약관은 주식회사 두들두(이하 “회사”)가 운영하는 「두들두(doodledo)」에서 구매한 상품의
+      주문취소, 반품 및 환불에 관한 사항을 정합니다. 본 약관에 정하지 않은 사항은
+      「전자상거래 등에서의 소비자보호에 관한 법률」, 「소비자분쟁해결기준」(공정거래위원회 고시) 등
+      관계 법령에 따릅니다.
+    </p>
+
+    <article>
+      <h2>제1조 (결제수단)</h2>
+      <ul>
+        <li><b>결제수단</b> — 신용카드, 카카오페이, 네이버페이, 토스 등</li>
+        <li>타인 명의의 주문 등 정상적인 주문이 아니라고 판단되는 경우, 회사는 해당 주문을 임의로 취소하거나 보류할 수 있습니다.</li>
+      </ul>
+    </article>
+
+    <article>
+      <h2>제2조 (주문취소)</h2>
+      <ul>
+        <li>결제 후 주문취소를 원하시는 경우 ‘마이페이지 &gt; 취소신청’ 또는 고객센터를 통하여 취소를 접수하실 수 있습니다.</li>
+        <li>주문상태가 ‘상품준비중’ 이전인 경우 취소 접수가 가능하며, 상품이 출고(발송)된 이후에는 취소 접수 및 배송지 변경이 불가합니다. 이 경우 상품 수령 후 반품 절차에 따라 처리됩니다.</li>
+        <li>취소 접수 후 환불 처리는 결제수단에 따라 취소일로부터 영업일 기준 3~7일 정도 소요될 수 있습니다.</li>
+        <li>무통장입금 등 현금성 결제의 취소·환불은 구매자 본인 명의의 계좌로 환불되며, 타인 명의 계좌로는 환불이 어렵습니다.</li>
+      </ul>
+    </article>
+
+    <article>
+      <h2>제3조 (반품 불가 사유)</h2>
+      <p class="lead">다음 각 호의 경우에는 반품이 제한될 수 있습니다.</p>
+      <ul>
+        <li>고객의 단순 변심으로 반품을 원하는 경우 배송비는 구매자가 부담합니다.</li>
+        <li>소비자의 책임 있는 사유로 상품 등이 멸실 또는 훼손된 경우</li>
+        <li>소비자의 사용 또는 일부 소비로 상품 등의 가치가 현저히 감소한 경우</li>
+        <li>시간의 경과로 재판매가 곤란할 정도로 상품 등의 가치가 현저히 감소한 경우</li>
+        <li>소비자의 요청에 따라 개별적으로 주문 제작되는 상품의 경우</li>
+        <li>복제가 가능한 상품 등의 포장을 훼손한 경우 (예: CD/LP, DVD/Blu-ray, 잡지, 화보집, 사진 등)</li>
+        <li>디지털 콘텐츠의 제공이 개시된 경우 (다만, 가분적 디지털콘텐츠로 구성된 계약 중 제공이 개시되지 아니한 부분은 제외)</li>
+        <li>그 밖에 「전자상거래 등에서의 소비자보호에 관한 법률」이 정하는 청약철회 제한 사유에 해당하는 경우</li>
+      </ul>
+    </article>
+
+    <article>
+      <h2>제4조 (소비자 피해보상 및 환불 지연에 따른 배상)</h2>
+      <ul>
+        <li>상품의 불량에 의한 반품·A/S·환불·품질보증 및 피해보상 등에 관한 사항은 「소비자분쟁해결기준」(공정거래위원회 고시)에 준하여 처리합니다.</li>
+        <li>대금 환불 및 환불 지연에 따른 배상금 지급의 조건·절차 등은 「전자상거래 등에서의 소비자보호에 관한 법률」에 따라 처리합니다.</li>
+      </ul>
+    </article>
+
+    <footer>
+      <div class="co">
+        주식회사 두들두&nbsp;&nbsp;|&nbsp;&nbsp;대표자 이혜나&nbsp;&nbsp;|&nbsp;&nbsp;사업자등록번호 743-87-03288<br />
+        경기도 광주시 오포안로 106&nbsp;&nbsp;|&nbsp;&nbsp;고객센터 <a href="mailto:cs@doodledo.io">cs@doodledo.io</a>
+      </div>
+      <a class="top" href="#top">맨 위로 ↑</a>
+    </footer>
+  </main>
+</body>
+</html>
